@@ -1,0 +1,14 @@
+# AssetScan-Pro - Example target list
+#
+# One hostname or IP per line. Blank lines and lines starting with '#'
+# are ignored. Pass this file with:
+#
+#     .\AssetScan.ps1 -InputFile .\examples\computers.txt
+#
+# Replace the placeholders below with real hostnames in your environment.
+
+PC-IT-01
+PC-IT-02
+PC-FINANCE-01
+PC-HR-01
+SRV-FILE-01

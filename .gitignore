@@ -1,0 +1,64 @@
+# ===========================================================================
+# AssetScan-Pro - .gitignore
+#
+# Generated reports may contain sensitive asset data: serial numbers, MAC
+# addresses, internal hostnames, IP addresses, and currently logged-on
+# user accounts. NONE of this should ever be committed to a public
+# repository.
+# ===========================================================================
+
+# --- Generated reports (entire folder, plus belt-and-braces patterns) -----
+reports/
+!reports/.gitkeep
+
+# Belt-and-braces: block report formats anywhere in the tree, in case a
+# user redirects -OutputPath to the repo root or a sibling folder.
+*.csv
+*.xlsx
+*.xls
+*.tsv
+*.json
+AssetScan_*.txt
+InventoryScan_*.txt
+InventoryScan_*.csv
+InventoryScan_*.xlsx
+
+# --- Local target lists (environment-specific, may contain real hostnames) -
+hosts.txt
+computers.txt
+targets.txt
+!examples/computers.txt
+
+# --- Credentials / secrets ------------------------------------------------
+*.cred
+*.pfx
+*.pem
+*.key
+.env
+.env.*
+secrets/
+
+# --- Logs and temp artifacts ----------------------------------------------
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.cache
+~$*
+
+# --- Editor / IDE noise ---------------------------------------------------
+.vscode/
+.idea/
+*.code-workspace
+
+# --- OS noise -------------------------------------------------------------
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# --- PowerShell -----------------------------------------------------------
+*.ps1xml.bak
+PSScriptAnalyzerSettings.psd1.user
